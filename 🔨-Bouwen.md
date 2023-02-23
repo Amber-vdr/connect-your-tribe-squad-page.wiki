@@ -1,7 +1,7 @@
 Eigenlijk alles wat ik heb geleerd tijdens de connect-your-tribe-profile-card heb ik nogmaals weer gebruikt voor de squad-page. Mijn plan van aanpak was om het visitekaartje eerst te gaan bouwen, zonder dat ik data haalde van de whois API. Dit wilde ik pas als laatste toevoegen. Nadat ik alles had gebouwd was het tijd om alle data te gaan ophalen van de API.
 
 ## AOS library
-Ik heb in de website gebruik gemaakt van de AOS-library. Het is een library die je toevoegt in de ```head``` van je ```html``` bestand. Het is library waar je verschillende fade-in animaties kan gebruiken. 
+Ik heb in de website gebruik gemaakt van de AOS-library. De library voeg je toe in de ```head``` van je ```html``` bestand. Het is een library waar je verschillende fade-in animaties kan gebruiken. 
 
 ```html
 <!-- Link naar de AOS library -->
@@ -16,6 +16,11 @@ Dit moest ik dan toevoegen onderaan de body om de animaties te kunnen activeren.
 <script>
     AOS.init();
 </script>
+```
+
+Je kon uit verschillende animaties kiezen en ik heb dan gekozen voor de fade-up animatie. De animatie heeft dan een delay en speelt maar 1 keer af.
+```html
+<h1 class="squad-title" data-aos="fade-up" data-aos-delay="200" data-aos-once="true"><%= squad.name %></h1>
 ```
 
 ## Whois API
