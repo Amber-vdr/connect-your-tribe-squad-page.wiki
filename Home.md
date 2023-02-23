@@ -2,7 +2,7 @@ Neem eens een kijkje door mijn wiki:
 
 * 📄  [Debriefing](https://github.com/Amberhva/connect-your-tribe-squad-page/wiki/%F0%9F%93%84-Debriefing)
 * 🔍  [Analyseren](https://github.com/Amberhva/connect-your-tribe-squad-page/wiki/%F0%9F%94%8D-Analyseren)
-* ✏️  [Ontwerpen]()
+* ✏️  [Ontwerpen](https://github.com/Amberhva/connect-your-tribe-squad-page/wiki/%E2%9C%8F%EF%B8%8F-Ontwerpen)
 * 🔨  [Bouwen]()
 * 📑  [Integreren]()
 * 🎮  [Testen]()
