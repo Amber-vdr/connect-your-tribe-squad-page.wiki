@@ -1,0 +1,3 @@
+Ik vond het moeilijk om met een goed ontwerp te komen voor de squad-page. Ik voelde me best inspiratieloos en had dus ook niet de dwang om iets te gaan uitschetsen. Ik wist wel, omdat ik zelf nieuw ben met Node dat ik eerst Node beter wilde leren ontdekken dan dat ik met een erg moeilijk design kwam voor de squad-page. Uiteindelijk kwam ik met een ontwerp, en dat is simpel dat iedereen zijn of haar visitekaartje heeft met hun avatar, naam, sub-titel, een bio (about me) en een link naar hun sociale media. Ik heb ook breakdown schets gemaakt, dit maakt een opzetje maken in VSCode voor mij veel gemakkelijker.
+
+![squad-page-nieuw](https://user-images.githubusercontent.com/112861033/220949597-aa4558cc-5267-4602-affd-d01cbda2d2e3.jpeg)
